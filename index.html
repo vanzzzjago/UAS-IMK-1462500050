@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TOKO BAROKAH</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#/">🛍️ TOKO <b>BAROKAH</b></a>
+  <input id="q" type="search" placeholder="Cari produk..." oninput="setQ(this.value)">
+  <nav id="nav"></nav>
+</header>
+<div id="mmenu" hidden></div>
+<main id="app"></main>
+<nav id="bnav"></nav>
+<div id="modal" hidden></div>
+<div id="toast"></div>
+<button id="chatbtn" onclick="chat()" aria-label="Live chat">💬</button>
+<div id="chatbox" hidden>
+  <div class="ch">Live Chat Barokah <button onclick="chat()">✕</button></div>
+  <div id="clog"><p class="bot">Halo! Ada yang bisa kami bantu? Tanya soal ongkir, bayar, retur, atau promo.</p></div>
+  <div id="qk"><button onclick="ask('Cek pesanan')">Cek pesanan</button><button onclick="ask('Cara bayar')">Cara bayar</button><button onclick="ask('Ongkir')">Ongkir</button><button onclick="ask('Voucher')">Voucher</button><button onclick="ask('Ukuran')">Ukuran</button><button onclick="ask('Retur')">Retur</button><button onclick="ask('Kaos pria')">Kaos pria</button><button onclick="ask('Hadiah lansia')">Hadiah lansia</button></div>
+  <form onsubmit="send(event)"><input id="cin" placeholder="Ketik pesan..." autocomplete="off"><button>Kirim</button></form>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
